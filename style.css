@@ -1,0 +1,114 @@
+*{
+    background-color:rgb(156, 169, 184);
+    padding :2px;
+    margin:7px; 
+
+}
+img {
+    border: 2px solid black;
+    border-radius: 70px;
+}
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: rgb(23, 124, 196);
+    color: rgb(35, 142, 209);
+}
+#one, #two, #three, #four, #five, #six{
+    text-align: left;
+    margin-right: 30px;;
+    background-color: aliceblue;
+    border: 2px solid black;
+    padding: 5px;
+}
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: white;
+    margin-bottom: 0;
+}
+body  {
+    /* text-align: center; */
+    padding: 40px;
+    padding-top: 1px;;
+}
+p {
+        padding: 10px 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #0b0d0b;
+    text-align: center;
+    text-decoration:underline;
+    
+}
+
+ul {
+    margin-left: 20px;
+    line-height: 1;
+     padding: 10px 20px;
+}
+
+
+#card {
+    background-color: white;
+    margin: 15px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    list-style-position: inside;
+}
+b {
+    background-color: white;
+}
+form {
+    max-width: 500px;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: aliceblue;
+    line-height: 0.5;
+}
+
+button {
+    max-width: 100px;
+    text-align: center;
+    padding: 10px;
+    background-color: bisque;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 50px;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background:rgb(28, 158, 234);
+}
